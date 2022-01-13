@@ -1,2 +1,11 @@
 https://www.ipaddress.com/
 https://ipaddress.com/website/github.com
+github.com
+140.82.112.4 
+assets-cdn.github.com
+185.199.108.153
+185.199.109.153
+185.199.110.153
+185.199.111.153
+github.global.ssl.fastly.net
+199.232.69.194
